@@ -37,3 +37,7 @@ Projet d'administration d'une infrastructure Windows Server 2025 réalisé dans 
 - Installation et configuration d'AD DS.
 - Création et organisation des utilisateurs, groupes et OU.
 - Intégration de
+
+### Organisation Active Directory : OU et groupes
+
+![Organisation Active Directory](captures/active-directory-ou-groupes.png)
