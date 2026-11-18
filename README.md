@@ -41,3 +41,7 @@ Projet d'administration d'une infrastructure Windows Server 2025 réalisé dans 
 ### Organisation Active Directory : OU et groupes
 
 ![Organisation Active Directory](captures/active-directory-ou-groupes.png)
+
+### Gestion des stratégies de groupe (GPO)
+
+![Configuration des GPO Windows Server](captures/windows-server-gpo.png)
